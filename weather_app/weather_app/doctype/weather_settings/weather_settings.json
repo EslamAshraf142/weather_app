@@ -1,0 +1,13 @@
+{
+  "doctype": "DocType",
+  "name": "Weather Settings",
+  "module": "Weather App",
+  "custom": 0,
+  "istable": 0,
+  "issingle": 1,
+  "fields": [
+    { "fieldname": "api_key", "label": "API Key", "fieldtype": "Data" },
+    { "fieldname": "default_city", "label": "Default City", "fieldtype": "Data", "default": "Riyadh" }
+  ]
+}
+
